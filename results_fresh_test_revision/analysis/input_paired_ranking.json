@@ -1,0 +1,254 @@
+[
+  {
+    "first": "deeponet_adam",
+    "second": "deeponet_muon_adam",
+    "mean_difference": -0.012198455495215732,
+    "simultaneous_low": -0.013154150409924438,
+    "simultaneous_high": -0.011242760580507025
+  },
+  {
+    "first": "deeponet_adam",
+    "second": "deeponet_output_muon_adam",
+    "mean_difference": 0.0008935853122342234,
+    "simultaneous_low": 0.0006587636101954853,
+    "simultaneous_high": 0.0011284070142729614
+  },
+  {
+    "first": "deeponet_adam",
+    "second": "full_adam",
+    "mean_difference": -0.022417645816550612,
+    "simultaneous_low": -0.0236948561921562,
+    "simultaneous_high": -0.021140435440945023
+  },
+  {
+    "first": "deeponet_adam",
+    "second": "full_muon_adam",
+    "mean_difference": 0.0002932457659078962,
+    "simultaneous_low": -0.0001637976677770534,
+    "simultaneous_high": 0.0007502891995928458
+  },
+  {
+    "first": "deeponet_adam",
+    "second": "mionet_adam",
+    "mean_difference": -0.0008579095697295075,
+    "simultaneous_low": -0.0012688509553363896,
+    "simultaneous_high": -0.00044696818412262547
+  },
+  {
+    "first": "deeponet_adam",
+    "second": "mionet_muon_adam",
+    "mean_difference": 7.791820989195075e-05,
+    "simultaneous_low": -0.0008706937843899433,
+    "simultaneous_high": 0.0010265302041738448
+  },
+  {
+    "first": "deeponet_adam",
+    "second": "noflow_adam",
+    "mean_difference": -0.016470132376281105,
+    "simultaneous_low": -0.017369813620281976,
+    "simultaneous_high": -0.015570451132280234
+  },
+  {
+    "first": "deeponet_adam",
+    "second": "noflow_muon_adam",
+    "mean_difference": -0.0009644538630477971,
+    "simultaneous_low": -0.0014602568908019626,
+    "simultaneous_high": -0.0004686508352936316
+  },
+  {
+    "first": "deeponet_muon_adam",
+    "second": "deeponet_output_muon_adam",
+    "mean_difference": 0.013092040807449955,
+    "simultaneous_low": 0.012123976516376587,
+    "simultaneous_high": 0.014060105098523323
+  },
+  {
+    "first": "deeponet_muon_adam",
+    "second": "full_adam",
+    "mean_difference": -0.010219190321334882,
+    "simultaneous_low": -0.011710959050407399,
+    "simultaneous_high": -0.008727421592262365
+  },
+  {
+    "first": "deeponet_muon_adam",
+    "second": "full_muon_adam",
+    "mean_difference": 0.012491701261123627,
+    "simultaneous_low": 0.011352010986326709,
+    "simultaneous_high": 0.013631391535920545
+  },
+  {
+    "first": "deeponet_muon_adam",
+    "second": "mionet_adam",
+    "mean_difference": 0.011340545925486223,
+    "simultaneous_low": 0.010279373244932038,
+    "simultaneous_high": 0.012401718606040408
+  },
+  {
+    "first": "deeponet_muon_adam",
+    "second": "mionet_muon_adam",
+    "mean_difference": 0.012276373705107682,
+    "simultaneous_low": 0.011088252046855273,
+    "simultaneous_high": 0.013464495363360092
+  },
+  {
+    "first": "deeponet_muon_adam",
+    "second": "noflow_adam",
+    "mean_difference": -0.004271676881065373,
+    "simultaneous_low": -0.005511925344747367,
+    "simultaneous_high": -0.003031428417383379
+  },
+  {
+    "first": "deeponet_muon_adam",
+    "second": "noflow_muon_adam",
+    "mean_difference": 0.011234001632167935,
+    "simultaneous_low": 0.010070171325182934,
+    "simultaneous_high": 0.012397831939152936
+  },
+  {
+    "first": "deeponet_output_muon_adam",
+    "second": "full_adam",
+    "mean_difference": -0.023311231128784835,
+    "simultaneous_low": -0.024631240329011345,
+    "simultaneous_high": -0.021991221928558326
+  },
+  {
+    "first": "deeponet_output_muon_adam",
+    "second": "full_muon_adam",
+    "mean_difference": -0.0006003395463263272,
+    "simultaneous_low": -0.0010381582499109237,
+    "simultaneous_high": -0.0001625208427417307
+  },
+  {
+    "first": "deeponet_output_muon_adam",
+    "second": "mionet_adam",
+    "mean_difference": -0.001751494881963731,
+    "simultaneous_low": -0.002159150555264238,
+    "simultaneous_high": -0.0013438392086632237
+  },
+  {
+    "first": "deeponet_output_muon_adam",
+    "second": "mionet_muon_adam",
+    "mean_difference": -0.0008156671023422727,
+    "simultaneous_low": -0.0018035975959387897,
+    "simultaneous_high": 0.00017226339125424415
+  },
+  {
+    "first": "deeponet_output_muon_adam",
+    "second": "noflow_adam",
+    "mean_difference": -0.01736371768851533,
+    "simultaneous_low": -0.018297032895564894,
+    "simultaneous_high": -0.016430402481465763
+  },
+  {
+    "first": "deeponet_output_muon_adam",
+    "second": "noflow_muon_adam",
+    "mean_difference": -0.0018580391752820206,
+    "simultaneous_low": -0.002329589526771069,
+    "simultaneous_high": -0.0013864888237929722
+  },
+  {
+    "first": "full_adam",
+    "second": "full_muon_adam",
+    "mean_difference": 0.02271089158245851,
+    "simultaneous_low": 0.02135688416336462,
+    "simultaneous_high": 0.024064899001552398
+  },
+  {
+    "first": "full_adam",
+    "second": "mionet_adam",
+    "mean_difference": 0.021559736246821105,
+    "simultaneous_low": 0.020315880826732614,
+    "simultaneous_high": 0.022803591666909595
+  },
+  {
+    "first": "full_adam",
+    "second": "mionet_muon_adam",
+    "mean_difference": 0.022495564026442563,
+    "simultaneous_low": 0.020816762265208424,
+    "simultaneous_high": 0.0241743657876767
+  },
+  {
+    "first": "full_adam",
+    "second": "noflow_adam",
+    "mean_difference": 0.005947513440269508,
+    "simultaneous_low": 0.005438541488784435,
+    "simultaneous_high": 0.0064564853917545816
+  },
+  {
+    "first": "full_adam",
+    "second": "noflow_muon_adam",
+    "mean_difference": 0.021453191953502815,
+    "simultaneous_low": 0.020034464855852824,
+    "simultaneous_high": 0.022871919051152805
+  },
+  {
+    "first": "full_muon_adam",
+    "second": "mionet_adam",
+    "mean_difference": -0.0011511553356374038,
+    "simultaneous_low": -0.0015882893093943462,
+    "simultaneous_high": -0.0007140213618804614
+  },
+  {
+    "first": "full_muon_adam",
+    "second": "mionet_muon_adam",
+    "mean_difference": -0.00021532755601594546,
+    "simultaneous_low": -0.0013350610352597114,
+    "simultaneous_high": 0.0009044059232278204
+  },
+  {
+    "first": "full_muon_adam",
+    "second": "noflow_adam",
+    "mean_difference": -0.016763378142189,
+    "simultaneous_low": -0.01770079259865182,
+    "simultaneous_high": -0.01582596368572618
+  },
+  {
+    "first": "full_muon_adam",
+    "second": "noflow_muon_adam",
+    "mean_difference": -0.0012576996289556932,
+    "simultaneous_low": -0.0013877422287660885,
+    "simultaneous_high": -0.001127657029145298
+  },
+  {
+    "first": "mionet_adam",
+    "second": "mionet_muon_adam",
+    "mean_difference": 0.0009358277796214583,
+    "simultaneous_low": -0.00021523398488345496,
+    "simultaneous_high": 0.0020868895441263713
+  },
+  {
+    "first": "mionet_adam",
+    "second": "noflow_adam",
+    "mean_difference": -0.015612222806551597,
+    "simultaneous_low": -0.01647436783439151,
+    "simultaneous_high": -0.014750077778711682
+  },
+  {
+    "first": "mionet_adam",
+    "second": "noflow_muon_adam",
+    "mean_difference": -0.00010654429331828947,
+    "simultaneous_low": -0.0005980325354711592,
+    "simultaneous_high": 0.00038494394883458035
+  },
+  {
+    "first": "mionet_muon_adam",
+    "second": "noflow_adam",
+    "mean_difference": -0.016548050586173056,
+    "simultaneous_low": -0.017946539625818804,
+    "simultaneous_high": -0.015149561546527308
+  },
+  {
+    "first": "mionet_muon_adam",
+    "second": "noflow_muon_adam",
+    "mean_difference": -0.0010423720729397477,
+    "simultaneous_low": -0.002166303488512538,
+    "simultaneous_high": 8.155934263304253e-05
+  },
+  {
+    "first": "noflow_adam",
+    "second": "noflow_muon_adam",
+    "mean_difference": 0.015505678513233307,
+    "simultaneous_low": 0.014500231682104866,
+    "simultaneous_high": 0.016511125344361745
+  }
+]

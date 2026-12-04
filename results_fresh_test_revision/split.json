@@ -1,0 +1,11 @@
+{
+  "protocol": {
+    "n_test": 1000,
+    "kappa_seed": 2026112801,
+    "initial_field_seed": 2026112802,
+    "workers": 4
+  },
+  "preprocessing_sha": "13d96d6d9e0722508ba158e2210293ddd4fa4547391690e9116b52b72a8f55f8",
+  "generator_sha": "9666ca88cd1a0d51a3d718e0d9ce95946f4a03161e999b74e70931a5fe86c7db",
+  "evaluator_sha": "3ccfc7205784b0f350eb7784932c2065ed21334954fce56f1ffec1e2b69618ab"
+}

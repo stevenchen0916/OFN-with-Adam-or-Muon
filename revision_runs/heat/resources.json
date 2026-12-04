@@ -1,0 +1,5 @@
+{
+  "workers": 4,
+  "threads_per_worker": 4,
+  "device": "cpu"
+}

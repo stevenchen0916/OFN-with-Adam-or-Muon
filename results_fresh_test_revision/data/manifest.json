@@ -1,0 +1,10 @@
+{
+  "frozen_inputs_sha": "8880317df5f8fd59b5a1aa7fc7283b292127c0a004e1af009087758048a20d74",
+  "test_sha": "3b9b42864e8fe5109cdad9e81196a0df234d770077c8e585b6c43e623452f1cd",
+  "n_test": 1000,
+  "kappa_seed": 2026112801,
+  "initial_field_seed": 2026112802,
+  "target_order": "y,x,t; snapshots.transpose(1,2,0).reshape(-1)",
+  "original_preprocessing_sha": "13d96d6d9e0722508ba158e2210293ddd4fa4547391690e9116b52b72a8f55f8",
+  "generation_seconds": 14.748732037842274
+}

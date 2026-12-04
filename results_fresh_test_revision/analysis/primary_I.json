@@ -1,0 +1,19 @@
+{
+  "n": 10,
+  "planned_n": 10,
+  "mean": -0.14355145275299297,
+  "sample_sd": 0.0850056754515194,
+  "analysis_status": "planned_complete",
+  "t_statistic": -5.340226399170297,
+  "paired_t_p": 0.0004683340561038999,
+  "t_ci_low": -0.20436084973393837,
+  "t_ci_high": -0.08274205577204757,
+  "t_status": "computed",
+  "wilcoxon": {
+    "statistic": 1.0,
+    "pvalue": 0.00390625,
+    "nonzero_n": 10,
+    "method": "all sign assignments; absolute midranks, exact zeros removed"
+  },
+  "confirmatory_t_p": 0.0004683340561038999
+}

@@ -1,0 +1,273 @@
+{
+  "context": {
+    "protocol_id": "24b6affe1d3341cb3df7343969b146bd004fbc523e29c950f08a66d534a920aa",
+    "manifest_sha": "dcde9b090ee31d8936aa2e60e8f50f0f97600eb1116b0cee12a1f89141b2558e",
+    "resources": {
+      "workers": 4,
+      "threads_per_worker": 4,
+      "device": "cpu"
+    },
+    "resource_id": "645c714b9e67",
+    "dataset_id": "bd5a2bdd7eac8451a893297a03a0c3943863c60d27c4127f99d33e5e494be4e7",
+    "revision_sources": {
+      "experiment.py": "277ea0be6f1d2b78748bcbc0dbbbc9be7820132199ecfe5bbdf1e96f9d9b83eb",
+      "design.py": "e7e006a9078f41c4c97693bbc171e7858b12630b0c6fd33aea6ee409032e74d1",
+      "models_control.py": "60d1a728b919199cce665c99c88535f133b03aa3e82342cd06ee3e9fcf65016f"
+    },
+    "raw_layer_sha": "049f254aca7317a8c605a4caf957740987bc72e5d0965155800e0a4e387c5879",
+    "published_tables": {
+      "selected_learning_rates.csv": "3522476760cd02ec53d3b544b16934dad0ae943c89993727c7190425c786c709",
+      "validation_lr.csv": "5916d02f8aac31c097032c40c354163ddbaf31d856163489d32ec87a1cd3e201"
+    }
+  },
+  "chosen": {
+    "published/full/adam": [
+      "full",
+      "adam",
+      0.001,
+      null,
+      20000
+    ],
+    "published/full/hybrid": [
+      "full",
+      "hybrid",
+      0.001,
+      0.001,
+      20000
+    ],
+    "published/noflow/adam": [
+      "noflow",
+      "adam",
+      0.001,
+      null,
+      20000
+    ],
+    "published/noflow/hybrid": [
+      "noflow",
+      "hybrid",
+      0.001,
+      0.003,
+      20000
+    ],
+    "individual/full/adam": [
+      "full",
+      "adam",
+      0.001,
+      null,
+      20000
+    ],
+    "individual/full/split": [
+      "full",
+      "split",
+      0.001,
+      0.003,
+      20000
+    ],
+    "individual/full/hybrid": [
+      "full",
+      "hybrid",
+      0.001,
+      0.001,
+      20000
+    ],
+    "individual/noflow/adam": [
+      "noflow",
+      "adam",
+      0.001,
+      null,
+      20000
+    ],
+    "individual/noflow/split": [
+      "noflow",
+      "split",
+      0.001,
+      0.001,
+      20000
+    ],
+    "individual/noflow/hybrid": [
+      "noflow",
+      "hybrid",
+      0.001,
+      0.003,
+      20000
+    ]
+  },
+  "validation_scores": [
+    {
+      "cfg": [
+        "full",
+        "hybrid",
+        0.001,
+        0.001,
+        20000
+      ],
+      "source": "archive",
+      "score": 0.03347055506446528
+    },
+    {
+      "cfg": [
+        "full",
+        "hybrid",
+        0.001,
+        0.003,
+        20000
+      ],
+      "source": "archive",
+      "score": 0.03408826530547215
+    },
+    {
+      "cfg": [
+        "noflow",
+        "hybrid",
+        0.001,
+        0.001,
+        20000
+      ],
+      "source": "archive",
+      "score": 0.03479223906700934
+    },
+    {
+      "cfg": [
+        "noflow",
+        "hybrid",
+        0.001,
+        0.003,
+        20000
+      ],
+      "source": "archive",
+      "score": 0.03385161918046314
+    },
+    {
+      "cfg": [
+        "full",
+        "split",
+        0.0003,
+        0.001,
+        20000
+      ],
+      "source": "new",
+      "score": 0.06395642663263404
+    },
+    {
+      "cfg": [
+        "full",
+        "split",
+        0.0003,
+        0.003,
+        20000
+      ],
+      "source": "new",
+      "score": 0.06636210918500572
+    },
+    {
+      "cfg": [
+        "full",
+        "split",
+        0.001,
+        0.001,
+        20000
+      ],
+      "source": "new",
+      "score": 0.05583105085065245
+    },
+    {
+      "cfg": [
+        "full",
+        "split",
+        0.001,
+        0.003,
+        20000
+      ],
+      "source": "new",
+      "score": 0.05428511247293426
+    },
+    {
+      "cfg": [
+        "full",
+        "hybrid",
+        0.0003,
+        0.001,
+        20000
+      ],
+      "source": "new",
+      "score": 0.038601145283404255
+    },
+    {
+      "cfg": [
+        "full",
+        "hybrid",
+        0.0003,
+        0.003,
+        20000
+      ],
+      "source": "new",
+      "score": 0.04103594743959099
+    },
+    {
+      "cfg": [
+        "noflow",
+        "split",
+        0.0003,
+        0.001,
+        20000
+      ],
+      "source": "new",
+      "score": 0.057308644154356284
+    },
+    {
+      "cfg": [
+        "noflow",
+        "split",
+        0.0003,
+        0.003,
+        20000
+      ],
+      "source": "new",
+      "score": 0.05881509113415809
+    },
+    {
+      "cfg": [
+        "noflow",
+        "split",
+        0.001,
+        0.001,
+        20000
+      ],
+      "source": "new",
+      "score": 0.04990458367971371
+    },
+    {
+      "cfg": [
+        "noflow",
+        "split",
+        0.001,
+        0.003,
+        20000
+      ],
+      "source": "new",
+      "score": 0.05448462558354101
+    },
+    {
+      "cfg": [
+        "noflow",
+        "hybrid",
+        0.0003,
+        0.001,
+        20000
+      ],
+      "source": "new",
+      "score": 0.04171417917528641
+    },
+    {
+      "cfg": [
+        "noflow",
+        "hybrid",
+        0.0003,
+        0.003,
+        20000
+      ],
+      "source": "new",
+      "score": 0.04223323994810455
+    }
+  ]
+}

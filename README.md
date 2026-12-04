@@ -58,4 +58,4 @@ The [Burgers training entry point](burgers/BurgersProject/run_campaign.py), [pai
 
 ## Additional OFN controls
 
-The [revision instructions](revision/README.md) describe grouped Adam, joint and common learning-rate settings, normalization and fixed-gate controls, and the longer cosine schedule. From a clone, submit from the repository root with `bash revision/submit.sh`. The [leave-one-seed-out table](revision/burgers_leave_one_out.csv) uses the original Burgers results. The fresh heat evaluator uses the [90 original checkpoints and their checksums](revision/original_heat/index.json). New training and fresh-test scores are generated on the compute node.
+The [revision supporting materials](revision/SUPPORTING_MATERIALS.md) contain the heat and Burgers control results, frozen validation selections, final checkpoints, and figure sources. The heat revision uses [1,000 independent test inputs](results_fresh_test_revision/data/test.npz). The [Slurm instructions](revision/SLURM.md) describe the commands used for the revision. The [leave-one-seed-out table](revision/burgers_leave_one_out.csv) uses the original Burgers results.
